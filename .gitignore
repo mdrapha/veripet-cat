@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+drive/
+data/raw_ingest/
+models/
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
