@@ -7,6 +7,12 @@ de treino/validacao para o ConvNeXt-S atual.
 
 ## Colab
 
+Use o notebook dedicado:
+
+```text
+notebooks/colab/02b_classification_optuna_workflow.ipynb
+```
+
 Instale o Optuna no runtime:
 
 ```python
