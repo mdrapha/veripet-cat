@@ -73,7 +73,7 @@ summary = run_optuna_classification_search(
         epochs=8,
         early_stopping_patience=3,
         use_amp=True,
-        num_workers=4,
+        num_workers=0,
         cache_images=False,
         study_name="cat_convnext_small_classification_optuna",
     )
@@ -109,3 +109,6 @@ Arquivos principais:
 Depois da busca, rode um treino final mais longo com os melhores parametros em
 uma celula separada ou adapte uma chamada nova mantendo o baseline original
 como referencia de comparacao.
+
+
+Se o runtime do Colab matar os workers do `DataLoader`, reduza `NUM_WORKERS` para `0` e tente novamente. Isso e o ajuste mais efetivo para evitar `worker exited unexpectedly` em trials repetidos.
